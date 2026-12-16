@@ -8,8 +8,6 @@ tags:
   - Honigraumfreigabe
 ---
 
-Glückliche Bienen
-
 Imker können durch gezielte Völkerführung die Harmonie im Bienenvolk beeinflussen und fördern.
 
 Durch meine langjährige Imkererfahrung und Beobachtung ist die "Wiener Betriebsweise" entstanden. Diese Betriebsweise unterstützt den natürlichen Ablauf im Bienenvolk. Wichtig ist: Brutnesterweiterung unten, Honigraumfreigabe oben. Eingriffe ins Bienenvolk werden auf ein Minimum reduziert.
