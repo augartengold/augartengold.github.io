@@ -10,5 +10,5 @@ Gedanken für Imkerinnen und Imker mit Verantwortung!
 
 Nachfolgend wurden zwei wichtige Artikel veröffentlicht:
 
-- [Wie empfinden die Bienen Eingriffe ins Bienenfolk]({{ site.url }}/assets/other/eingriffe-ins-bienenvolk.pdf)
+- [Wie empfinden die Bienen Eingriffe ins Bienenvolk]({{ site.url }}/assets/other/eingriffe-ins-bienenvolk.pdf)
 - [Eine Betriebsweise für Wien und andere Regionen]({{ site.url }}/assets/other/betriebsweise-wien.pdf)

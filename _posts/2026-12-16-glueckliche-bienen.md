@@ -16,5 +16,5 @@ Ich habe 50 Jahre lang in Vorarlberg geimkert. Die Bienenhaltung in Wien eröffn
 
 Nachfolgend wurden auch zwei wichtige Artikel zum Thema "Wiener Betriebsweise" veröffentlicht:
 
-- [Wie empfinden die Bienen Eingriffe ins Bienenfolk]({{ site.url }}/assets/other/eingriffe-ins-bienenvolk.pdf)
+- [Wie empfinden die Bienen Eingriffe ins Bienenvolk]({{ site.url }}/assets/other/eingriffe-ins-bienenvolk.pdf)
 - [Eine Betriebsweise für Wien und andere Regionen]({{ site.url }}/assets/other/betriebsweise-wien.pdf)
